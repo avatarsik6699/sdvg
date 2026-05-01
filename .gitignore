@@ -74,3 +74,4 @@ postgres-data/
 # Project-local
 TODO.md
 # uv.lock — keep tracked
+tmp/

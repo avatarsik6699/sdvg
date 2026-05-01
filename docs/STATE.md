@@ -51,6 +51,8 @@ None
 
 | Date   | Event |
 |--------|-------|
+| 2026-05-02 | Design reference screenshot captured in SPEC frontend/design sections; no CONTEXT bump |
+| 2026-05-02 | SPEC v2.0 finalized from tmp/PRE_SPEC.md; CONTEXT bumped to v1.1; no phases exist yet |
 | 2026-05-01 | Project initialized with SDD workflow |
 
 <!-- Add entries: [date]: PHASE_N completed / spec changed / blocker resolved -->
